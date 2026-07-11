@@ -154,7 +154,7 @@ place = "Nyanya"
 print('N' in place)
 print('a' not in place)
 # Identity operators --> (is, is not)
-WORD = "Early"
+WORD = "Early"Gpas.append(gpa)
 WORD1 = "Late"
 print(WORD is WORD1)
 print(WORD is not WORD1)
