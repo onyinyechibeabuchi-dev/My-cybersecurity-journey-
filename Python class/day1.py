@@ -116,3 +116,6 @@ print(info.split()) #----> splits each word
 print(info.strip()) #--> Removes unecessary spaces
 print(info1.replace("WEDNESDAY", "THURSDAY"))
 print(info1.replace("HAPPY", "SAD"))
+
+
+# my c
